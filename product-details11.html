@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Stardust Handbag</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg site-nav">
+
+    
+    <div class="container">
+     <div><a href="#home"> <img src="ruby logo transparent.png" style="width: 10%;"></a></div>
+      
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="/index.html#bestsellers">BEST SELLERS</a></li>
+          <li class="nav-item"><a class="nav-link" href="/index.html#newarrivals">NEW ARRIVALS</a></li>
+          <li class="nav-item"><a class="nav-link" href="/index.html#holidaycollection">HOLIDAY COLLECTION</a></li>
+          <li class="nav-item"><a class="nav-link" href="/PRODUCT CATALOG/product-catalog.html">CATEGORIES</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">ABOUT</a></li>
+        </ul>
+      </div>
+  </nav>
+
+   <section class="product-details">
+    <div class="product-image">
+         <img src="product 23.png" alt="Cosmic Stardust Handbag">
+    </div>
+
+    <div class="product-info">
+
+            <h1>Cosmic Stardust</h1>
+
+            <h2>₱6,200</h2>
+
+            <p class="description">
+                A blue denim handbag with gemtones
+                to make your look extravagant.
+            </p>
+
+             <label>Quantity</label>
+
+              <div class="quantity">
+                <button onclick="changeQuantity(-1)">
+                    −
+                </button>
+
+                <span id="quantity">1</span>
+
+                <button onclick="changeQuantity(1)">
+                    +
+                </button>
+            </div>
+
+             <div class="buttons">
+
+                <button class="add-cart"
+                        onclick="addToCart()">
+                    Add to Cart
+                </button>
+
+                <button class="favorite"
+                        onclick="toggleFavorite()">
+                    ♡
+                </button>
+
+            </div>
+
+        </div>
+
+   </section>
+
+    <script>
+        let quantity = 1;
+
+        function changeQuantity(amount) {
+            quantity = quantity + amount;
+
+            if (quantity < 1) {
+                quantity = 1;
+            }
+
+            document.getElementById("quantity")
+                .textContent = quantity;
+        }
+
+         
+        function addToCart() {
+            let product = {
+            name: "Cosmic Stardust",
+            price: 6200,
+            image: "product 23.png",
+            quantity: quantity
+    };
+
+         let cart = JSON.parse(localStorage.getItem("rubyCart")) || [];
+
+          let existingProduct = cart.find(
+        item => item.name === product.name
+    );
+
+        if (existingProduct) {
+            existingProduct.quantity += quantity;
+    }   else {
+            cart.push(product);
+    }
+
+         localStorage.setItem("rubyCart", JSON.stringify(cart));
+
+        alert("Fruitie Taste added to your cart!");
+
+         window.location.href = "shopping-cart.html";
+
+        }
+
+         function toggleFavorite() {
+            let button = document.querySelector(".favorite");
+
+            if (button.textContent.trim() === "♡") {
+                button.textContent = "♥";
+            } else {
+                button.textContent = "♡";
+            }
+        }
+    </script>
+   
+</body>
+</html>

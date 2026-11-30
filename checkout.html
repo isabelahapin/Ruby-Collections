@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg site-nav">
+    
+    <div class="container">
+     <div><a href="/index.html#home"> <img src="ruby logo transparent.png" style="width: 10%;"></a></div>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="/index.html#bestsellers">BEST SELLERS</a></li>
+          <li class="nav-item"><a class="nav-link" href="/index.html#newarrivals">NEW ARRIVALS</a></li>
+          <li class="nav-item"><a class="nav-link" href="/index.html#holidaycollection">HOLIDAY COLLECTION</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categories">CATEGORIES</a></li>
+          <li class="nav-item"><a class="nav-link" href="/ABOUT US/about us.html#about">ABOUT</a></li>
+        </ul>
+      </div>
+  </nav>
+  
+    <div class="checkout-container">
+
+    <div class="checkout-form">
+
+        <h3>CONTACT INFORMATION</h3>
+        <p>Email</p>
+        <input type="email" required>
+
+         <h3>ADDRESS</h3>
+
+        <p>Full Name</p>
+        <input type="text" required>
+
+        <p>Street Address</p>
+        <input type="text" required>
+
+        <input type="text" placeholder="Apartment, suite, etc.">
+
+        <div class="address-row">
+            <div>
+                <p>City</p>
+                <input type="text" required>
+            </div>
+
+             <h3>PAYMENT INFO</h3>
+                <div class="payment-options">
+
+                <label>
+                    <input type="radio" name="payment" value="gcash" required>
+                    GCash
+                </label>
+
+                <label>
+                    <input type="radio" name="payment" value="cash">
+                    Cash on Delivery
+                </label>
+
+                <label>
+                    <input type="radio" name="payment" value="card">
+                    Credit / Debit Card
+                </label>
+
+                    <form action="#" method="post">
+
+                        <button type="submit" class="submit-btn">
+                            PLACE ORDER
+                        </button>
+
+                    </form>
+
+            </div>
+
+        </div>
+</body>
+</html>

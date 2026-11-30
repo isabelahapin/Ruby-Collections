@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ruby Handbag</title>>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar site-nav">
+    <div class="container">
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="ruby logo transparent.png" alt="Ruby Logo">
+            </a>
+        </div>
+
+        <div class="navbar-collapse">
+            <ul class="navbar-nav">
+                <li><a class="nav-link" href="/index.html#bestsellers">BEST SELLERS</a></li>
+                <li><a class="nav-link" href="/index.html#newarrivals">NEW ARRIVALS</a></li>
+                <li><a class="nav-link" href="/index.html#holidaycollection">HOLIDAY COLLECTION</a></li>
+                <li><a class="nav-link" href="/PRODUCT CATALOG/product-catalog.html">CATEGORIES</a></li>
+                <li><a class="nav-link" href="#about">ABOUT</a></li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+   <section class="product-details">
+    <div class="product-image">
+         <img src="product 14.png" alt="Dragon Ruby Handbag">
+    </div>
+
+    <div class="product-info">
+
+            <h1>Dragon Ruby</h1>
+
+            <h2>₱3,460</h2>
+
+            <p class="description">
+                A fruity-inspired handbag with floral details,
+              perfect for adding a playful touch to your outfit.
+            </p>
+
+             <label>Quantity</label>
+
+              <div class="quantity">
+                <button onclick="changeQuantity(-1)">
+                    −
+                </button>
+
+                <span id="quantity">1</span>
+
+                <button onclick="changeQuantity(1)">
+                    +
+                </button>
+            </div>
+
+             <div class="buttons">
+
+                <button class="add-cart"
+                        onclick="addToCart()">
+                    Add to Cart
+                </button>
+
+                <button class="favorite"
+                        onclick="toggleFavorite()">
+                    ♡
+                </button>
+
+            </div>
+
+        </div>
+
+   </section>
+
+    <script>
+        let quantity = 1;
+
+        function changeQuantity(amount) {
+            quantity = quantity + amount;
+
+            if (quantity < 1) {
+                quantity = 1;
+            }
+
+            document.getElementById("quantity")
+                .textContent = quantity;
+        }
+
+         
+        function addToCart() {
+            let product = {
+            name: "Dragon Ruby",
+            price: 3460,
+            image: "product 14.png",
+            quantity: quantity
+    };
+
+         let cart = JSON.parse(localStorage.getItem("rubyCart")) || [];
+
+          let existingProduct = cart.find(
+        item => item.name === product.name
+    );
+
+        if (existingProduct) {
+            existingProduct.quantity += quantity;
+    }   else {
+            cart.push(product);
+    }
+
+         localStorage.setItem("rubyCart", JSON.stringify(cart));
+
+        alert("Dragon Ruby added to your cart!");
+
+         window.location.href = "shopping-cart.html";
+
+        }
+
+         function toggleFavorite() {
+            let button = document.querySelector(".favorite");
+
+            if (button.textContent.trim() === "♡") {
+                button.textContent = "♥";
+            } else {
+                button.textContent = "♡";
+            }
+        }
+    </script>
+   
+</body>
+</html>

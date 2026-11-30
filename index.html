@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ruby Co. — considered bags for everyday living.">
+  <title>Ruby | Everyday, Elevated</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+
+  <nav class="navbar navbar-expand-lg site-nav">
+
+    
+    <div class="container">
+     <div><a href="#home"> <img src="ruby logo transparent.png" style="width: 10%;"></a></div>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#bestsellers">BEST SELLERS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#newarrivals">NEW ARRIVALS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#holidaycollection">HOLIDAY COLLECTION</a></li>
+          <li class="nav-item"><a class="nav-link" href="/product-catalog.html">CATEGORIES</a></li>
+          <li class="nav-item"><a class="nav-link" href="/about us.html#about">ABOUT</a></li>
+        </ul>
+      </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <h1>Carry less<br><em>Style more</em></h1>
+        <p class="hero-description">Thoughtful shapes, beautiful textures, and the little details that make every day feel considered.</p>
+        <a class="button-dark" href="#bestsellers">Discover the collection </a>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="hero-image" src="banner.jpg" alt="Minimal tan leather handbag styled against a warm neutral background">
+        <div class="image-caption"></div>
+      </div>
+    </section>
+
+    <section class="section-block collection-section" id="newarrivals">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR EVERYDAY</p><h2>New style for your <em>everyday look.</em></h2></div>
+      </div>
+      <div class="category-grid">
+        <a class="category-card category-large" href="#bestsellers">
+          <img src="product 1.png">
+          <div class="category-label"><div><h3>Classic Red</h3></div></div>
+        </a>
+        <a class="category-card" href="#bestsellers">
+          <img src="product 2.png">
+          <div class="category-label"><div><h3>Stylish Moment</h3></div></div>
+        </a>
+        <a class="category-card" href="#bestsellers">
+          <img src="product 3.png">
+          <div class="category-label"><div><h3>Mini Style</h3></div></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section-block holidaycollection-section" id="holidaycollection">
+      <div class="section-heading">
+        <div><p class="eyebrow">For the Season</p><h2><em>Holiday</em> Collections.</h2></div>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image"><img src="product 4.png"></div>
+          <div class="product-info"><div><h3>Golden Touch</h3></div><span>₱2,500</span></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="product 5.png"></div>
+          <div class="product-info"><div><h3>Green Vibes</h3></div><span>₱2,970</span></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="product 6.png"></div>
+          <div class="product-info"><div><h3>Blooming Chic</h3></div><span>₱3,999</span></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="product 7.png"></div>
+          <div class="product-info"><div><h3>Denim x Gold</h3></div><span>₱3,670</span></div>
+        </article>
+      </div>
+    </section>
+
+       <section class="section-block bestsellers-section" id="bestsellers">
+      <div class="section-heading">
+        <div><p class="eyebrow">CROWD'S FAVORITES</p><h2>Considered <em>classics.</em></h2></div>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image"><img src="product 8.png"></div>
+          <div class="product-info"><div><h3>Classic PolkaDot</h3></div><span>₱1,350</span></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="product 9.png"></div>
+          <div class="product-info"><div><h3>Pretty in Purple</h3></div><span>₱2,450</span></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="product 10.png"></div>
+          <div class="product-info"><div><h3>Mini Flower Bag</h3></div><span>₱2,190</span></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="product 11.png"></div>
+          <div class="product-info"><div><h3>Cherry Love</h3></div><span>₱2,889</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image"><img src="ruby bag.jpg"></div>
+      <div class="story-copy"><p class="eyebrow">A LITTLE LESS, A LOT MORE</p><h2>Good design lives<br>in the <em>details.</em></h2><p>Ruby is built to make your outfit more stylish and carry bags comfortably. We make versatile, understated bags that fit into your life.</p></div>
+    </section>
+
+    <section class="newsletter-section">
+      <p class="eyebrow">A NOTE FROM RUBY</p><h2>Good things, <em>in your inbox.</em></h2>
+      <p>New drops and a little inspiration for your everyday.</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); document.getElementById('newsletter-message').textContent='Thank you for joining Ruby!';">
+        <input id="emailAddress" type="email" placeholder="Your email address" required>
+        <button type="submit">Sign me up <span>→</span></button>
+      </form>
+      <p id="newsletter-message" aria-live="polite">By signing up, you agree to receive updates from Ruby.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="about">
+    <div class="footer-main">
+      <div><a href="#home"> <img src="ruby logo transparent.png" style="width: 30%;"></a></div>
+      <div class="footer-brand"></div>
+      <div class="footer-column"><h4>Help</h4><a href="mailto:hello@rubyco.example">Contact us</a><a href="#footer">Shipping & returns</a><a href="#footer">FAQs</a></div>
+      <div class="footer-column footer-contact"><h4>Say hello</h4><a href="mailto:ruby@gmail.com">ruby@gmail.com</a><p>Monday–Friday, 9am–5pm PHT</p></div>
+    </div>
+  </footer>
+
+
+</body>
+</html>
