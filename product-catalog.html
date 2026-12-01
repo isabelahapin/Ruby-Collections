@@ -317,7 +317,7 @@
 
         <button id="clear-cart">Clear Cart</button>
 
-         <a href="./checkout.html#checkout"
+         <a href="./checkout.html#cout"
            class="product-link"> </a>
 
          <button id="checkout">Checkout</button>
@@ -466,7 +466,7 @@ filterProducts();
       localStorage.setItem("rubyCart", JSON.stringify(cart));
     }
 
-    function displayCart() {
+    function  displayCart() {
 
       cartItems.innerHTML = "";
 
@@ -529,17 +529,21 @@ filterProducts();
 
     document.getElementById("checkout").addEventListener("click", function() {
 
-       if (cart.length === 0) {
+    
+    if (cart.length === 0) {
         alert("Your cart is empty. Please add products first.");
         return;
-    }})
+    }
 
-     let total = 0;
+    
+    let total = 0;
 
     cart.forEach(function(item) {
         total += item.price * item.quantity;
+    });
 
-         let orderSummary = "Order Summary:\n\n";
+    
+    let orderSummary = "Order Summary:\n\n";
 
     cart.forEach(function(item) {
         orderSummary +=
@@ -552,26 +556,16 @@ filterProducts();
     orderSummary +=
         "\nTotal: ₱" + total.toLocaleString("en-PH");
 
-    });
-      
-      
-       let confirmOrder = confirm(
-        orderSummary + "\n\nConfirm your order?"
+    
+    let confirmOrder = confirm(
+        orderSummary + "\n\nProceed to checkout?"
     );
 
     if (confirmOrder) {
-
-        alert("Thank you for shopping at Ruby!\nYour order has been placed.");
-
-        
-        cart = [];
-
-        saveCart();
-        displayCart();
-
+        window.location.href = "./checkout.html";
     }
 
-    displayCart();
+});
   </script>
 
 </body>
