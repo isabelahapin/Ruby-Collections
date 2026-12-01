@@ -553,9 +553,10 @@ filterProducts();
         "\nTotal: ₱" + total.toLocaleString("en-PH");
 
     });
-
-      let confirmOrder = confirm(
-        orderSummary + "\n\nConfirm your order?"
+      
+      let confirmOrder = "";
+       confirmOrder = confirm(
+        orderSummary += "\n\nConfirm your order?"
     );
 
     if (confirmOrder) {
